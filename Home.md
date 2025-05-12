@@ -1,6 +1,13 @@
 # Ardiuno IDE Setup
 
-## Install the Arduino IDE.
+## Install the Arduino IDE
+
+https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-Arduino-IDE
+
+## Install the Pico Board
+
+https://github.com/earlephilhower/arduino-pico/blob/master/docs/install.rst
+
 ## Install dependencies
 
 ```
