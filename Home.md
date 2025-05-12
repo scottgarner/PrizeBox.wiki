@@ -8,7 +8,7 @@ https://support.arduino.cc/hc/en-us/articles/360019833020-Download-and-install-A
 
 https://github.com/earlephilhower/arduino-pico/blob/master/docs/install.rst
 
-## Install dependencies
+## Install Dependencies
 
 ```
 name=MPR121
