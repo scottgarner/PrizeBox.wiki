@@ -1,7 +1,7 @@
-Format:
-
 ### Adafruit 12-Key Capacitive Touch Sensor   
 Part Number: [MPR121](https://www.adafruit.com/product/1982) 
+
+Image
 
 Senses touch inputs from aluminum panels and sends information to Raspberry Pi.
 
@@ -9,16 +9,22 @@ Senses touch inputs from aluminum panels and sends information to Raspberry Pi.
 ### Raspberry Pi   
 Part Number: [Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) 
 
+Image
+
 Microcontroller brain. Services inputs from sensors and actuators to the connected computer via usb.
 
 
 ### MonkMakes   
 Part Number: [Mosfetti](https://monkmakes.com/mosfetti) 
 
+Image
+
 Board that functions as a series of on/off switches for LED strip and solenoid lock.
 
 
 ### Custom CodeTv PCB
+
+Image
 
 Custom I/O board. Each board contains jumper PCBs that indicate each board’s number to the computer.
 
@@ -26,13 +32,26 @@ Custom I/O board. Each board contains jumper PCBs that indicate each board’s n
 ### Electric Solenoid Lock (9V~12V)  
 Part Number: [FIT0620](https://www.dfrobot.com/product-1856.html) 
 
+Image
+
 Receives input from Pico 2 and Mosfetti and opens door latch. Also has a manual release.
+
 
 ### Buzzer
 
+Image
+
+
 ### 12V DC Power Brick
+
+Image
+
 
 ### USB Mini Cable
 
+Image
+
+
 ### 12V LED Strip
 
+Image
