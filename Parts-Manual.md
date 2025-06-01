@@ -9,7 +9,7 @@ Senses touch inputs from aluminum panels and sends information to Raspberry Pi.
 ### Raspberry Pi   
 Part Number: [Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) 
 
-Image
+![](https://assets.raspberrypi.com/static/f87cac0ae6356780a3ebc93923c52ef5/88ce8/pico-2.webp)
 
 Microcontroller brain. Services inputs from sensors and actuators to the connected computer via usb.
 
@@ -32,7 +32,7 @@ Custom I/O board. Each board contains jumper PCBs that indicate each board’s n
 ### Electric Solenoid Lock (9V~12V)  
 Part Number: [FIT0620](https://www.dfrobot.com/product-1856.html) 
 
-Image
+![](https://dfimg.dfrobot.com/enshop/FIT0620/FIT0620_Main_01.jpg)
 
 Receives input from Pico 2 and Mosfetti and opens door latch. Also has a manual release.
 
