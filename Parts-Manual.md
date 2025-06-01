@@ -1,7 +1,7 @@
 ### Adafruit 12-Key Capacitive Touch Sensor   
 Part Number: [MPR121](https://www.adafruit.com/product/1982) 
 
-Image
+![](https://cdn-shop.adafruit.com/970x728/1982-12.jpg)
 
 Senses touch inputs from aluminum panels and sends information to Raspberry Pi.
 
