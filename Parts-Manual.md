@@ -1,22 +1,23 @@
 Format:
 
-Name#  
-Part Number:
-Link: 
+### Adafruit 12-Key Capacitive Touch Sensor   
+Part Number: [MPR121](https://www.adafruit.com/product/1982) 
 
 
+### Raspberry Pi   
+Part Number: [Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) 
 
-Electric Solenoid Lock (9V~12V)
-Part Number: [FIT0620](https://www.dfrobot.com/product-1856.html)
+
+### MonkMakes   
+Part Number: [Mosfetti](https://monkmakes.com/mosfetti) 
 
 
-Adafruit
+### Custom CodeTv PCB
 
-Raspberry Pi
 
-Monk Makes
+### Electric Solenoid Lock (9V~12V)  
+Part Number: [FIT0620](https://www.dfrobot.com/product-1856.html) 
 
-Custom CodeTv PCB
 
 Buzzer
 
