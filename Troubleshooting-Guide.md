@@ -29,28 +29,30 @@ During transit, connections may have loosened.
 * Terminal block is plugged into board
 
 
-## no keys are responsive
+## No keys are responsive
+
 * power light is on adafruit
 * USB connection from computer to pico2
 * verify that software is communicating
 * replace adafruit with spare part
 
 ## Exterior lights are not responding (mosfetti)
+
 * Double check orange light is on
 * ABC light up but colors don’t, check screw terminal connections on mosfetti
 * If there is power but no lights, check screw terminals between mosfetti and pcb
 * replace mosfetti with spare part
 
 ## Lock is not responding (mosfetti)
+
 * Double check orange light is on
 * D light up but lock doesn’t release, check screw terminal connections on mosfetti
 * If there is power but no D light, check screw terminals between mosfetti and pcb
 * replace mosfetti with spare part
 
-## A severe electrical impact went through the sensor and shorted a board!
+## Nothing is working!
 
-While this is very unlikely, extremely high energy traveling though the sensors can short a board. Try other troubleshooting first before assuming a board is damaged as they have built in safety mechanisms for excess voltage.
-
+* If all connections are correct, it is possible that the Raspberry Pi Pico 2 has failed. Replace with a space after updating its software with the [Arduino IDE](https://github.com/scottgarner/PrizeBox/wiki/Arduino-IDE-Setup).
 
 ## Keys are still unresponsive or trigger on their own.
 
