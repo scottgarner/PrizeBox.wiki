@@ -1,3 +1,10 @@
+# Proof of Life
+
+Check these lights and power indicators to see if everything is working:
+* Power light for each surge protector (4 total)
+* Mosfetti orange power indicator
+* 
+
 ## One key on the keypad isn’t working!
 
 During transit, connections may have loosened. Check to see that the screw of the broken key is tight and the wire has good connection. The buzzer should make a sound when touched on the screw if connection is working. Connection may have also come loose on the board. These can be retightened as well.
