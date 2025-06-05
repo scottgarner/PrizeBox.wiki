@@ -22,7 +22,7 @@ Image
 Board that functions as a series of on/off switches for LED strip and solenoid lock.
 
 
-### Custom CodeTv PCB
+### Custom CodeTV PCB
 
 Image
 
