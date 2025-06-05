@@ -1,9 +1,23 @@
 # Proof of Life
 
+## Is everything powered on?
+
 Check these lights and power indicators to see if everything is working:
-* Power light for each surge protector (4 total)
+* Red Power light for each surge protector (4 total)
 * Mosfetti orange power indicator
-* 
+* Green light on adafruit touch sensor board
+* all 4 tvs on and showing an image
+
+## Are boards communicating?
+
+* Pressing any key on the keypad should produce a sound
+* Touching a screw post on back of keypad should also make a sound
+* When any indicator lights (red blue green) (ABC)
+* When unlocked light flashes briefly (D)
+
+# Troubleshooting
+
+If any of the tests fail, check the following:
 
 ## One key on the keypad isn’t working!
 
