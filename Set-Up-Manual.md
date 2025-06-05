@@ -1,0 +1,1 @@
+Transcribe video from Scott on how to plug things in
