@@ -52,6 +52,11 @@ During transit, connections may have loosened.
 While this is very unlikely, extremely high energy traveling though the sensors can short a board. Try other troubleshooting first before assuming a board is damaged as they have built in safety mechanisms for excess voltage.
 
 
-## When I press the keypad, nothing happens!
+## Keys are still unresponsive or trigger on their own.
 
-The sensitivity has been tuned so that it responds to most people’s touch. However, different electrical environments can change it’s effectiveness. If the buttons are not activating or are activating too much, then the sensitivity can be adjusted.
+Key sensitivity has been tuned to respond to most people’s touch. However, different electrical environments can change responsiveness. If all else fails, the key press/release threshold can be manually adjusted in [Prize.ino](https://github.com/scottgarner/PrizeBox/blob/8873aa878c8f7feb369fb95011b0b56e146a1ca8/Arduino/PrizeBox/PrizeBox.ino#L88-L89).
+
+`touch_threshold`: This value determines how much the capacitance of the sensor needs to change to be considered a touch. A lower touch threshold makes the sensor more sensitive to touches, but also more likely to register noise as a touch. 
+`release_threshold`: This value determines how much the capacitance needs to change from its initial baseline after a touch to be considered a release. A lower release threshold makes the sensor more sensitive to releases, but also more likely to register noise as a release. 
+
+After changing these values, each Pico 2 must be reprogramed with the [Arduino IDE](https://github.com/scottgarner/PrizeBox/wiki/Arduino-IDE-Setup).
