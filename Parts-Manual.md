@@ -37,21 +37,18 @@ Part Number: [FIT0620](https://www.dfrobot.com/product-1856.html)
 Receives input from Pico 2 and Mosfetti and opens door latch. Also has a manual release.
 
 
-### Buzzer
-
-Image
-
-
-### 12V DC Power Brick
-
-Image
+### DC 3-24V Active Piezo Buzzer
+[Product Page](https://a.co/d/cr1Oapb)
 
 
-### USB Mini Cable
-
-Image
+![51DqpGZaapL _AC_SL1100_](https://github.com/user-attachments/assets/732eda8c-101f-43d3-8984-867a8f254efa)
 
 
-### 12V LED Strip
+### ALITOVE DC 12V 5A Power Supply
+Part Number: [12V-5A-BK](https://alitove.com/products/alitove-dc-12v-5a-power-supply)
+![71qniwQTBdL _SL1500_](https://github.com/user-attachments/assets/fcf9af32-2bcc-4866-a3b2-19af264a5ea1)
 
-Image
+
+### 12V 5M/16.4ft LED Strip Light Natural White 4000K
+[Product Page](https://www.amazon.com/dp/B08H4YST71?ref_=cm_sw_r_cp_ud_dp_AA2N679BMM48K7SJF6W3)
+![71KQJ4YMi5L _AC_SL1500_](https://a.co/d/efNnuaD)
