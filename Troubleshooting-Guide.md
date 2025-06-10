@@ -25,10 +25,10 @@ If any of the tests fail, check the following:
 ## One key on the keypad isn’t working!
 
 During transit, connections may have loosened. 
-* Use operator manual to make sure keys are being pressed properly
-* Check to see that the bolt of the broken key is tight and the wire has good connection.
-* Connection may have also come loose on the screw terminals on the board. These can be retightened as well.
-* Terminal block is plugged into board
+1. Use operator manual to make sure keys are being pressed properly.
+2. Check to see that the bolt of the broken key is tight and the wire has good connection.
+3. Connection may have also come loose on the screw terminals on the CodeTV PCB. These can be retightened as well with a small screwdriver.
+4. Screw terminal block is plugged into board.
 
 
 ## No keys are responsive
