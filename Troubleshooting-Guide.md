@@ -33,24 +33,31 @@ During transit, connections may have loosened.
 
 ## No keys are responsive
 
-* power light is on adafruit
-* USB connection from computer to pico2
-* verify that software is communicating
-* replace adafruit with spare part
+Check the following:
+* Green power light on Adafruit board
+* USB connection from computer to Rasberry Pi Pico2
+* Verify that software is communicating
 
-## Exterior lights are not responding (mosfetti)
+If all else fails:
+* Replace Adafruit board with spare part
 
-* Double check orange light is on
-* ABC light up but colors don’t, check screw terminal connections on mosfetti
-* If there is power but no lights, check screw terminals between mosfetti and pcb
-* replace mosfetti with spare part
+## Exterior lights are not responding
 
-## Lock is not responding (mosfetti)
+* Double check orange power light on Mosfetti board
+* ABC light up on the board but the colors don’t? Check screw terminal connections on Mosfetti board
+* If there is power but no color or ABC lights, check screw terminals between Mosfetti and CodeTV PCB
 
-* Double check orange light is on
-* D light up but lock doesn’t release, check screw terminal connections on mosfetti
-* If there is power but no D light, check screw terminals between mosfetti and pcb
-* replace mosfetti with spare part
+If all else fails:
+* Replace Mosfetti board with spare part
+
+## Lock is not responding
+
+* Double check orange power light on Mosfetti board
+* D indicator lights up but lock doesn’t release, check screw terminal connections on Mosfetti
+* If there is power but no D light, check screw terminals between Mosfetti and CodeTV PCB
+
+If all else fails:
+* Replace Mosfetti board with spare part
 
 ## Nothing is working!
 
