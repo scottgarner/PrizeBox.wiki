@@ -24,7 +24,7 @@ Board that functions as a series of on/off switches for LED strip and solenoid l
 
 ### Custom CodeTV PCB
 
-Image
+![20250527_153412_Original](https://github.com/user-attachments/assets/1eac2d73-1731-4339-86b0-3ec8ba074163)
 
 Custom I/O board. Each board contains jumper PCBs that indicate each board’s number to the computer.
 
