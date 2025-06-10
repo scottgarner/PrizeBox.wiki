@@ -1,5 +1,10 @@
 # Proof of Life
 
+![CodeTV Power Strip Diagram 2](https://github.com/user-attachments/assets/3bbafef3-99dc-4d7a-85fb-4b748bcc1580)
+![CodeTV Board Diagram](https://github.com/user-attachments/assets/b0b7b137-af8e-4091-98bd-4dd33235b5ff)
+![CodeTV Power Strip Diagram](https://github.com/user-attachments/assets/d847d679-bd46-450b-824e-972e2f19fd16)
+
+
 ## Is everything powered on?
 
 Check the below lights and power indicators to see if everything is working. If anything is missing, double check all power:
