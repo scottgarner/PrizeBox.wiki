@@ -17,7 +17,7 @@ Microcontroller brain. Services inputs from sensors and actuators to the connect
 ### MonkMakes   
 Part Number: [Mosfetti](https://monkmakes.com/mosfetti) 
 
-Image
+![5757-03](https://github.com/user-attachments/assets/6dd50f5d-37f7-459e-8410-6d3eec033edb)
 
 Board that functions as a series of on/off switches for LED strip and solenoid lock.
 
