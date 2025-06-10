@@ -51,4 +51,6 @@ Part Number: [12V-5A-BK](https://alitove.com/products/alitove-dc-12v-5a-power-su
 
 ### 12V 5M/16.4ft LED Strip Light Natural White 4000K
 [Product Page](https://www.amazon.com/dp/B08H4YST71?ref_=cm_sw_r_cp_ud_dp_AA2N679BMM48K7SJF6W3)
-![71KQJ4YMi5L _AC_SL1500_](https://a.co/d/efNnuaD)
+
+![71HhYk3BrtL _AC_SL1500_](https://github.com/user-attachments/assets/7479a857-57a1-4698-be71-b8d248064ca1)
+
