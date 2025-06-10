@@ -3,18 +3,20 @@
 ## Is everything powered on?
 
 Check the below lights and power indicators to see if everything is working. If anything is missing, double check all power:
-* Red Power light for each surge protector (4 total)
-* Blue light on power brick in each keypad enclosure (4 total)
-* Mosfetti orange power indicator
-* Green light on adafruit touch sensor board
-* all 4 tvs on and showing an image
+* Red power light on each surge protector
+* Blue power light on power cable brick in each keypad enclosure 
+* Orange power light on Mosfetti board
+* Green power light on Adafruit touch sensor board
+* TV is on and showing an image
+
+Each wall has its own set of these, for 4 total.
 
 ## Are boards communicating?
 
 * Pressing any key on the keypad should produce a sound
 * Touching a screw post on back of keypad should also make a sound
-* When any indicator lights (red blue green) (ABC)
-* When unlocked light flashes briefly (D)
+* When any indicator lights (Red, Blue, and Green) a corresponding light should show on the Mosfetti board (A, B, or C)
+* When the door is unlocked, a light on the Mosfetti board light flashes briefly (D)
 
 # Troubleshooting
 
