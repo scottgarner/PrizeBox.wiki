@@ -15,7 +15,7 @@ The sensitivity for the keypad has been tuned to be as balanced as possible. How
 
 ### Prize door won’t open. 
 
-A participant entered their code, but the door release isn’t working? There is a manual release on each of the locks. Press the silver latch and the door will open. 
+A participant entered their code, but the door release isn’t working? There is a manual release on each of the locks. Press the silver latch in the direction indicated by the arrow and the door will open. 
 
-
+![Lock Diagram](https://github.com/user-attachments/assets/46272dab-127c-424c-8bed-8953960b9740)
 
