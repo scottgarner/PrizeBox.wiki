@@ -8,7 +8,7 @@
 ## Things to note
 
 * Each wall has its necessary cables stored in the lockers as it travels, making for an easy set up. 
-* HDMI connector is known to have issues connecting. However a simple power cycle seems to resolve any problems.
+* HDMI splitter is known to have issues connecting. However a simple power cycle seems to resolve any problems.
 * Wall 2 has a unique wiring situation due to technical issues that have been resolved by this change.
 * Connections may have come loose during travel. Before any part replacements, be sure to check all connections including power cables, HDMI and USB plugs.
 
